@@ -1,1 +1,24 @@
 Modellizzare la struttura di una tabella per memorizzare tutti i dati riguardanti delle auto usate messe in vendita da un concessionario.
+
+
+id - UNSIGNED INT - PRIMARY_KEY (UNIQUE, NOT NULL) - AUTOINCREMENT
+marca - VARCHAR(255) - NOT NULL
+modello - VARCHAR(255) - NOT NULL
+variante_modello - VARCHAR(255) - NOT NULL
+anno_fabbricazione - YEAR - NULL
+anno_immatricolazione - YEAR - NOT NULL
+chilometraggio - UNSIGNED MEDIUMINT - NOT NULL - DEFAULT(0)
+colore_esterno - VARCHAR(500) - NOT NULL
+cavalli - UNSIGNED SMALLINT - NULL
+alimentazione - VARCHAR(255) - NULL
+classe_di_emissione - VARCHAR(255) - NULL
+tipologia_cambio - VARCHAR(255) - NULL
+tipologia_carrozzeria - VARCHAR(255) - NULL
+numero_sedili - UNSIGNED TINYINT - NULL
+numero_porte - UNSIGNED TINYINT - NULL
+sensori - VARCHAR(255) - NULL
+condizioni - VARCHAR(255) - NULL
+foto - VARCHAR(255) - NULL
+prezzo - DECIMAL(9,2) - NOT NULL
+sconto - DECIMAL(9,2) - NOT NULL
+created_at - TIMESTAMP - NOT NULL
